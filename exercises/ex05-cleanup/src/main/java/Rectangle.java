@@ -7,6 +7,7 @@ public class Rectangle {
         this.height=h;
     }
 
+
     public double area(){
         return width*height;
     }
@@ -16,14 +17,11 @@ public class Rectangle {
      * @param factor
      */
     public void scale(double factor) {
-      width = width * factor;
-      height = height * factor;
+        width *= factor;
+        height *= factor;
     }
 
     public boolean isLargerThan(Rectangle other){
-        if(area() > other.area())
-            return true;
-        else
-            return false;
+        return area() > other.area();
     }
 }
