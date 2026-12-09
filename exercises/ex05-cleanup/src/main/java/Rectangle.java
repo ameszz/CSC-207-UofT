@@ -2,7 +2,7 @@ public class Rectangle {
     private double width;
     private double height;
 
-    public Rectangle(double w,double h){
+    public Rectangle(double w, double h){
         this.width=w;
         this.height=h;
     }
@@ -14,7 +14,8 @@ public class Rectangle {
 
     /**
      * scales the rectangle
-     * @param factor
+     *
+     * @param factor the amount by which to scale the width and height
      */
     public void scale(double factor) {
         width *= factor;

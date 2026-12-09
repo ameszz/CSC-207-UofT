@@ -30,13 +30,9 @@ public class CounterPanel extends JPanel {
   public CounterPanel() {
     add(label);
     add(button);
-    button.addActionListener(new ActionListener() {
-        @Override
-        public void actionPerformed(ActionEvent e) {
-            count++;
-            label.setText("Count: " + count);
-        }
-    });
+    button.addActionListener(e -> {
+          count++;
+          label.setText("Count: " + count);});
     // add an action listener to `button` (see Chapter 4.3:
     //       button.addActionListener(...)). When the button is clicked, its
     //       actionPerformed should increment `count` and then call
