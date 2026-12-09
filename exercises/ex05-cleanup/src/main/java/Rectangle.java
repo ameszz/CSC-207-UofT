@@ -1,4 +1,5 @@
 public class Rectangle {
+
     private double width;
     private double height;
 
@@ -7,13 +8,12 @@ public class Rectangle {
         this.height=h;
     }
 
-
     public double area(){
         return width*height;
     }
 
     /**
-     * scales the rectangle
+     * Scales both dimensions of the rectangle by the given factor.
      *
      * @param factor the amount by which to scale the width and height
      */
@@ -22,7 +22,13 @@ public class Rectangle {
         height *= factor;
     }
 
-    public boolean isLargerThan(Rectangle other){
+    /**
+     * Checks whether this rectangle has a larger area than another rectangle.
+     *
+     * @param other the rectangle to compare with
+     * @return true if this rectangle has a larger area, false otherwise
+     */
+    public boolean isLargerThan(Rectangle other) {
         return area() > other.area();
     }
 }
